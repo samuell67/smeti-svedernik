@@ -1,0 +1,1 @@
+# smeti-svedernik
